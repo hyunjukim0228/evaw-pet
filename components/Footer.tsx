@@ -16,7 +16,7 @@ export default function Footer() {
           <b>애견미용학원</b>
         </p>
         <p className="footer-biz-info">
-          학원명 : 애견미용학원대전점 · 대표 : 김명자 · 사이트 소유자 : 김현주
+          학원명 : 애견미용학원대전점 · 대표 : 김명자 · 사이트 소유자 : 박성우
           <br />
           사업자등록번호 : 211-87-42130
           <br />
