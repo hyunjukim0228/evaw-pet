@@ -31,7 +31,7 @@ const PURPOSES = [
   { value: "cert", label: "📜 자격증" },
   { value: "job", label: "💼 취업" },
   { value: "startup", label: "🏪 창업" },
-  { value: "hobby", label: "🐾 취미·반려견 케어" },
+  { value: "hobby", label: "🐾 반려견 케어" },
   { value: "student", label: "📚 중·고등반" },
   { value: "unsure", label: "🤔 고민 중" },
 ] as const;
