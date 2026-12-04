@@ -6,7 +6,7 @@
 // 2026-09-18: 전화번호 확정 반영(사용자 제공) — Header 뱃지·상담완료 다이얼로그의 전화 버튼이
 // 자동으로 tel: 실제 링크로 전환됨(값 유무로 자동 분기하는 기존 로직, 코드 수정 불필요).
 export const contactLinks = {
-  phone: "010-4347-7645",
+  phone: "010-2583-7645",
   kakaoUrl: "https://open.kakao.com/o/sGpFVTJi", // 카카오톡 오픈채팅
   naverUrl: "https://form.naver.com/response/8nGrkd3fUGISrO0GiiVluw", // 네이버 폼(문의)
 };

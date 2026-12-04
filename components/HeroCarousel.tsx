@@ -9,7 +9,7 @@ export default function HeroCarousel() {
     <Link href="/curriculum" className="hero-carousel" aria-label="자격증·실견수업 알아보기 — 커리큘럼 보기">
       <img
         src="/images/hero/main-banner.webp"
-        alt="자격증 준비는 빠르게, 수업은 현장 실무 그대로 — 3급·2급 자격증 준비, 개별 진도, 가정견 100% 실습"
+        alt="자격증 준비는 빠르게, 수업은 현장 실무 그대로 — 3급·2급 단기취득 준비, 개별 진도, 가정견 100% 실습"
         className="hero-img"
         draggable={false}
       />

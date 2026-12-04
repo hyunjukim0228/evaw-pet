@@ -13,7 +13,7 @@ const SLIDES = [
   {
     title: "3급2급 자격증 취득 과정",
     mainSrc: "/images/license-main.webp",
-    mainAlt: "한국애견미용인협회(KAPP) 3급·2급 자격증 취득 — 가위 기초·위그 연습·자격증 준비·개별진도. 자격증 과정 알아보기",
+    mainAlt: "한국애견미용인협회(KAPP) 3급·2급 자격증 단기취득 — 시험 결과에 따라 단기취득 가능. 가위 기초·위그 연습·자격증 준비·개별진도. 자격증 과정 알아보기",
     detailSrc: "/images/license-detail.webp",
     detailAlt: "KAPP 민간자격 3급·2급 자격증 취득 — STEP 01 가위 기초 연습, STEP 02 위그로 컷 연습, STEP 03 필기·실기 시험 준비. 필기 80점 이상, 실기 램클립 2시간(3급 75점·2급 90점 이상). 국가공인 자격이 아닌 민간자격",
     buttonLabel: "3급/2급 자격증 취득",

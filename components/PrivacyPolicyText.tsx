@@ -65,7 +65,7 @@ export default function PrivacyPolicyText() {
       </p>
       <ul>
         <li>성명: 김명자 (대표)</li>
-        <li>연락처: 010-4347-7645</li>
+        <li>연락처: 010-2583-7645</li>
         <li>이메일: sbshyunduu@naver.com</li>
       </ul>
 
@@ -89,7 +89,7 @@ export default function PrivacyPolicyText() {
         <br />
         주소 : 대전광역시 서구 대덕대로 182 10층
         <br />
-        대표전화 : 010-4347-7645 · 대표이메일 : khyunduu@naver.com
+        대표전화 : 010-2583-7645 · 대표이메일 : khyunduu@naver.com
       </p>
     </>
   );

@@ -245,7 +245,7 @@ export default function HomePage() {
           <p className="sec-sub">등록 전 궁금한 내용을 편하게 남겨주세요.</p>
           <ConsultForm />
           <p className="note">
-            전화 상담도 가능합니다. <a href="tel:010-4347-7645">010-4347-7645</a>
+            전화 상담도 가능합니다. <a href="tel:010-2583-7645">010-2583-7645</a>
           </p>
         </div>
       </section>
@@ -311,7 +311,7 @@ export default function HomePage() {
           <p>
             <b>전화</b>
             <br />
-            <a href="tel:010-4347-7645">010-4347-7645</a>
+            <a href="tel:010-2583-7645">010-2583-7645</a>
           </p>
           <p className="note">※ 지도·주차·대중교통 안내는 추후 추가합니다.</p>
         </div>
