@@ -28,15 +28,7 @@ const SLIDES = [
     buttonLabel: "가정견 100% 실견수업 살펴보기",
     consultLabel: "🎓 실견수업·교육과정 문의하기",
   },
-  {
-    title: "반려견 케어 상생반",
-    mainSrc: "/images/hobby-care-main.webp",
-    mainAlt: "반려견 케어 상생반 4주 과정 — 내 손으로 시작하는 우리 강아지 케어, 기초부터 차근차근. 가위 기초·위그 연습·위생미용·목욕과 드라이. 상생반 수강 상담하기",
-    detailSrc: "/images/hobby-care-detail.webp",
-    detailAlt: "반려견 케어 상생반 4주 교육과정 — 이런 분께 추천: 우리 강아지를 직접 케어하고 싶은 분, 미용도구 사용이 아직 서툰 분, 애견미용을 시작하고 싶은 분. 1~2주차 가위 기초·부분 위그 실습(가위 잡는 법, 훈련밴드로 기본 움직임, 일자 자르기), 3주차 얼굴 위그 디자인컷, 4주차 자견 위생미용·베이싱(귀 청소·발바닥·발톱 등 위생관리, 목욕·드라이). 반려견 상태를 살피며 안전하게 실습하며, 수업 일정과 수강 안내는 상담으로 확인",
-    buttonLabel: "반려견 케어 상생반 살펴보기",
-    consultLabel: "🐶 상생반 수강 상담하기",
-  },
+  // 2026-12-14 사용자 요청: 반려견 케어 상생반 카드 삭제
 ];
 
 export default function CourseSlider() {
@@ -75,8 +67,8 @@ export default function CourseSlider() {
         speed={10000}
         autoplay={{ delay: 0, disableOnInteraction: false, pauseOnMouseEnter: true }}
       >
-        {/* ponytail: 3장만으론 loop 복제 여유가 부족해 2벌 렌더 */}
-        {[...SLIDES, ...SLIDES].map(({ title, ...detail }, i) => (
+        {/* ponytail: 2장만으론 loop 복제 여유가 부족해 3벌 렌더 */}
+        {[...SLIDES, ...SLIDES, ...SLIDES].map(({ title, ...detail }, i) => (
           <SwiperSlide key={i}>
             <h3 className="cs-title">{title}</h3>
             <HomeGroomingDetail {...detail} />

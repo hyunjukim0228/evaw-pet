@@ -89,7 +89,7 @@ export default function HomePage() {
         <div className="wrap" style={{ textAlign: "center" }}>
           <span className="sec-tag">🐩 대표 과정</span>
           <h2 className="sec-title">이바우펫 대표 과정</h2>
-          <p className="sec-sub">자격증 취득부터 가정견 실습, 우리 강아지 케어까지 — 목표에 맞는 과정을 골라보세요.</p>
+          <p className="sec-sub">자격증 취득부터 가정견 실습까지 — 목표에 맞는 과정을 골라보세요.</p>
           <CourseSlider />
           {/* 2026-10-20: 장학지원·무료특강 썸네일 → 각 랜딩페이지 */}
           <div className="promo-thumbs">
